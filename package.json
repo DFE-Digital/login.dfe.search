@@ -27,7 +27,7 @@
     "express": "^4.22.1",
     "helmet": "^7.2.0",
     "lodash": "^4.17.21",
-    "login.dfe.api-client": "^2.0.4-prerelease",
+    "login.dfe.api-client": "^2.0.5-prerelease",
     "login.dfe.api.auth": "2.3.5-prerelease",
     "login.dfe.async-retry": "github:DFE-Digital/login.dfe.async-retry#2.0.4-prerelease",
     "login.dfe.config.schema.common": "^2.1.9-prerelease",
